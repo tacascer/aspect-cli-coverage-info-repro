@@ -1,0 +1,3 @@
+load(":test_rule.bzl", "passing_test")
+
+passing_test(name = "passing_test")

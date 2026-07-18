@@ -1,0 +1,9 @@
+version(
+    "2026.28.13",
+    sources = [
+        github(
+            org = "aspect-build",
+            repo = "aspect-cli",
+        ),
+    ],
+)

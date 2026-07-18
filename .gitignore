@@ -1,0 +1,3 @@
+/bazel-*
+/coverage-report.lcov
+/MODULE.bazel.lock

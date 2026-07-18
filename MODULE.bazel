@@ -1,0 +1,4 @@
+module(name = "aspect_cli_coverage_info_repro")
+
+repro = use_extension("//:extensions.bzl", "repro", isolate = True)
+use_repo(repro, "generated")
